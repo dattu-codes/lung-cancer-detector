@@ -1,0 +1,25 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# Local Database
+*.db
+backend/lung_cancer.db
+
+# Dynamic media uploads
+backend/static/media/*.png
+!backend/static/media/.gitkeep
+
+# Node packages and builds
+node_modules/
+frontend/node_modules/
+frontend/dist/
+.env
+.env.local
+
+# OS junk
+.DS_Store
+Thumbs.db
